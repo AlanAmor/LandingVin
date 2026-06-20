@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VIN | Moda de Autor</title>
+    <meta
+      name="description"
+      content="VIN es una marca de ropa de autor: minimalismo clásico-futurista en tonos sepia para mentes jóvenes y artísticas."
+    />
+    <meta
+      name="keywords"
+      content="VIN, moda, ropa, streetwear, arte, estilo sepia, diseño futurista, marca de ropa"
+    />
+    <meta name="author" content="VIN" />
+    <meta name="theme-color" content="#16110d" />
+
+    <meta property="og:title" content="VIN | Moda de Autor" />
+    <meta
+      property="og:description"
+      content="Minimalismo clásico-futurista para quienes visten arte."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="img/IMG_0891.jpg" />
+    <meta property="og:locale" content="es_ES" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ClothingStore",
+        "name": "VIN",
+        "description": "Marca mexicana de ropa y cultura visual de estilo clásico-futurista para público joven y artístico.",
+        "image": ["img/IMG_0888.jpg", "img/IMG_0890.jpg", "img/IMG_0891.jpg"],
+        "url": "https://vin.example.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "MX",
+          "addressLocality": "Ciudad de México"
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "VIN"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="hero-shell" id="inicio">
+      <nav class="navbar navbar-expand-lg vin-navbar fixed-top" aria-label="Navegación principal">
+        <div class="container">
+          <a class="navbar-brand vin-brand" href="#inicio">VIN</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#vinNav"
+            aria-controls="vinNav"
+            aria-expanded="false"
+            aria-label="Abrir navegación"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="vinNav">
+            <ul class="navbar-nav ms-auto gap-lg-2">
+              <li class="nav-item"><a class="nav-link" href="#coleccion">Colección</a></li>
+              <li class="nav-item"><a class="nav-link" href="#esencia">Esencia</a></li>
+              <li class="nav-item"><a class="nav-link" href="#editorial">Editorial</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <section class="hero section-pad d-flex align-items-center">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container position-relative z-2">
+          <div class="row align-items-end gy-4">
+            <div class="col-lg-7" data-reveal="up">
+              <p class="kicker">Moda de autor</p>
+              <h1 class="hero-title">Clásico. Futurista. Absolutamente VIN.</h1>
+              <p class="hero-subtitle">
+                Siluetas limpias, texturas nostálgicas y una dirección visual que convierte cada prenda en una obra portátil.
+              </p>
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                <a href="#coleccion" class="btn vin-btn ripple-btn">Ver colección</a>
+                <a href="#contacto" class="btn vin-btn-outline ripple-btn">Colaborar con VIN</a>
+              </div>
+            </div>
+            <div class="col-lg-5" data-reveal="left">
+              <figure class="hero-image-wrap tilt-card mb-0">
+                <img
+                  src="img/IMG_0891.jpg"
+                  class="img-fluid hero-image"
+                  alt="Editorial VIN en tonos sepia"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="coleccion" class="section-pad">
+        <div class="container">
+          <div class="section-head" data-reveal="up">
+            <p class="kicker">Drop actual</p>
+            <h2>Colección Fantasmal</h2>
+          </div>
+
+          <div class="row g-4 mt-1">
+            <article class="col-md-6 col-lg-4" data-reveal="up" data-reveal-delay="100">
+              <div class="vin-card tilt-card h-100">
+                <img
+                  src="img/IMG_0888.jpg"
+                  class="img-fluid vin-card-img"
+                  alt="Look VIN con capa ligera"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="vin-card-body">
+                  <h3 class="vin-card-title">Niebla I</h3>
+                  <p class="vin-card-text">Cortes estructurados con caída fluida para movimiento urbano.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="col-md-6 col-lg-4" data-reveal="up" data-reveal-delay="200">
+              <div class="vin-card tilt-card h-100">
+                <img
+                  src="img/IMG_0890.jpg"
+                  class="img-fluid vin-card-img"
+                  alt="Set VIN con estilo clásico contemporáneo"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="vin-card-body">
+                  <h3 class="vin-card-title">Niebla II</h3>
+                  <p class="vin-card-text">Paleta sepia intensa y detalles sobrios para presencia artística.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="col-md-6 col-lg-4" data-reveal="up" data-reveal-delay="300">
+              <div class="vin-card tilt-card h-100">
+                <img
+                  src="img/IMG_0891.jpg"
+                  class="img-fluid vin-card-img"
+                  alt="Retrato de campaña VIN"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="vin-card-body">
+                  <h3 class="vin-card-title">Niebla III</h3>
+                  <p class="vin-card-text">Texturas oscuras, líneas puras y carácter de galería.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="esencia" class="section-pad section-esencia">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6" data-reveal="right">
+              <img
+                src="img/IMG_0890.jpg"
+                class="img-fluid esencia-img"
+                alt="Inspiración VIN: moda y arte"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="col-lg-6" data-reveal="left">
+              <p class="kicker">Nuestra esencia</p>
+              <h2>Diseñamos ropa para quienes curan su estética como una exposición.</h2>
+              <p class="lead-copy">
+                VIN nace en la frontera entre atelier y calle. Cada prenda responde a una idea: vestir con identidad,
+                sin ruido y con una atmósfera que permanezca en la memoria.
+              </p>
+              <ul class="vin-list">
+                <li>Patrones minimalistas con narrativa visual.</li>
+                <li>Acabados que dialogan con fotografía editorial.</li>
+                <li>Siluetas pensadas para destacar en movimiento.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="editorial" class="section-pad">
+        <div class="container">
+          <div class="section-head" data-reveal="up">
+            <p class="kicker">Empresa VIN</p>
+            <h2>Somos una firma mexicana que diseña cultura, no solo indumentaria.</h2>
+            <p class="lead-copy editorial-copy mt-3 mb-0">
+              Desde Ciudad de México creamos colecciones, cápsulas visuales y colaboraciones artísticas.
+              Nuestro lema resume la visión de la marca:
+              <strong class="vin-slogan">VIN: Viste el futuro, honra el origen.</strong>
+            </p>
+          </div>
+
+          <div class="row g-4 mt-1">
+            <div class="col-lg-4" data-reveal="up" data-reveal-delay="100">
+              <div class="feature-box h-100">
+                <h3>Origen mexicano</h3>
+                <p>Estudio creativo nacido en CDMX con producción y dirección de arte local.</p>
+              </div>
+            </div>
+            <div class="col-lg-4" data-reveal="up" data-reveal-delay="200">
+              <div class="feature-box h-100">
+                <h3>Más allá de la ropa</h3>
+                <p>Desarrollamos editoriales, intervenciones visuales y experiencias para comunidad creativa.</p>
+              </div>
+            </div>
+            <div class="col-lg-4" data-reveal="up" data-reveal-delay="300">
+              <div class="feature-box h-100">
+                <h3>Visión 2026</h3>
+                <p>Expandir colaboraciones con artistas emergentes y llevar VIN a escenarios internacionales.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contacto" class="section-pad vin-footer">
+      <div class="container">
+        <div class="row g-4 align-items-end">
+          <div class="col-lg-8" data-reveal="up">
+            <p class="kicker">Contacto</p>
+            <h2 class="mb-3">Hablemos de tu próximo drop.</h2>
+            <p class="mb-0 footer-copy">info@vinstudio.com • Instagram: @vinstudio</p>
+          </div>
+          <div class="col-lg-4 text-lg-end" data-reveal="up" data-reveal-delay="140">
+            <a class="btn vin-btn ripple-btn" href="mailto:info@vinstudio.com">Enviar correo</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <script src="script.js" defer></script>
+  </body>
+</html>
